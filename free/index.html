@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-PT">
-<head><script>/* demo settings isolation */(function(){try{var L=localStorage,S='sd-pre-demo',D=/[?&]demo(=|&|$)/.test(location.search),tk=Object.keys(L).some(function(k){return /^sb-.*-auth-token$/.test(k)&&L.getItem(k)});
+<head><script>try{if(/[?&]login(=|&|$)/.test(location.search))document.documentElement.classList.add('go-login')}catch(e){}</script><style>html.go-login #appView{visibility:hidden}</style><script>/* demo settings isolation */(function(){try{var L=localStorage,S='sd-pre-demo',D=/[?&]demo(=|&|$)/.test(location.search),tk=Object.keys(L).some(function(k){return /^sb-.*-auth-token$/.test(k)&&L.getItem(k)});
 function own(k){return /^(sn-|sd-)/.test(k)&&k!==S&&k!=='sd-user'&&!/^sd-(cache|outbox|gpsloc)-/.test(k)}
 var snap=L.getItem(S);
 window.__demoSnap=function(){if(L.getItem(S))return;var o={};Object.keys(L).forEach(function(k){if(own(k))o[k]=L.getItem(k)});L.setItem(S,JSON.stringify(o))};if(D&&(!tk||/[?&]demo=peek(&|$)/.test(location.search))){if(!snap){var o={};Object.keys(L).forEach(function(k){if(own(k))o[k]=L.getItem(k)});L.setItem(S,JSON.stringify(o))}}
@@ -2072,7 +2072,7 @@ html[lang^="en"] .ap-card.ap-ofc::before{content:"COMPETITION"}html[lang^="es"] 
 #demoBar .dm-go{display:flex!important;align-items:center;gap:0;flex:none;width:auto!important;border:0!important;border-radius:0 12px 12px 0!important;background:transparent!important;padding:0 18px!important;color:var(--accent)!important;font-weight:600!important;font-size:15px!important;white-space:nowrap;cursor:pointer}
 #demoBar .dm-go::after{content:'\203A';font-size:22px;line-height:1;margin-left:10px}
 #demoBar .dm-go:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)!important}
-html #demoBar .dm-t,html.bn-sub #demoBar .dm-t{font-size:0!important}html #demoBar .dm-t::after,html.bn-sub #demoBar .dm-t::after{content:attr(data-s)!important;font-size:14px!important}html body .safe-row .dm-go3,html body .ap-sw .dm-go3,html body .dm-go3{display:none!important}}</style><style>.au-demo{max-width:420px;margin:16px auto 0;display:grid;gap:10px;text-align:center}.au-try{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;text-align:center;border:1.5px solid var(--accent);border-radius:999px;padding:13px 16px;color:var(--accent);font-weight:700;font-size:16px}.au-try:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)}.au-try:focus-visible{outline:2px solid #5cc3cf;outline-offset:2px}.au-dh{margin:0 8px;color:var(--muted);font-size:14px;line-height:1.45}#authView:has(#newPassForm:not([hidden])) .au-demo{display:none}</style><style>.xp{display:flex;align-items:center;gap:10px;margin:0 0 12px}.xp[hidden]{display:none!important}.xp-b{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border:1.5px dashed var(--xc);border-radius:12px;color:var(--xc);font-weight:700;font-size:15px;text-align:center;background:color-mix(in srgb,var(--xc) 8%,transparent)}.xp-b::after{content:'\203A';font-size:20px;line-height:1}.xp-b:hover{background:color-mix(in srgb,var(--xc) 14%,transparent)}.xp-b:focus-visible{outline:2px solid #5cc3cf;outline-offset:2px}.xp{--xc:var(--sea)}.xp.on{--xc:var(--accent)}.xp #arrBtn{flex:none}html.apnea .xp{display:none!important}html.ex-view #exampleNotice{display:none!important}</style></head>
+html #demoBar .dm-t,html.bn-sub #demoBar .dm-t{font-size:0!important}html #demoBar .dm-t::after,html.bn-sub #demoBar .dm-t::after{content:attr(data-s)!important;font-size:14px!important}html body .safe-row .dm-go3,html body .ap-sw .dm-go3,html body .dm-go3{display:none!important}}</style><style>.au-demo{max-width:420px;margin:16px auto 0;display:grid;gap:10px;text-align:center}.au-try{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;text-align:center;border:1.5px solid var(--accent);border-radius:999px;padding:13px 16px;color:var(--accent);font-weight:700;font-size:16px}.au-try:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)}.au-try:focus-visible{outline:2px solid #5cc3cf;outline-offset:2px}.au-dh{margin:0 8px;color:var(--muted);font-size:14px;line-height:1.45}#authView:has(#newPassForm:not([hidden])) .au-demo{display:none}</style><style>.xp{display:flex;align-items:center;gap:10px;margin:0}html:not(.ex-view) .xp:not([hidden])+.count-row{display:none!important}html:not(.ex-view) body:has(.xp:not([hidden])) #list>.ob{padding-top:0!important;margin-top:0!important}.xp-b,.xp-b:hover,.xp-b:focus,.xp-b:active{border-color:var(--xc)!important;color:var(--xc)!important;outline:none!important}.xp[hidden]{display:none!important}.xp-b{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border:1.5px dashed var(--xc);border-radius:12px;color:var(--xc);font-weight:700;font-size:15px;text-align:center;background:color-mix(in srgb,var(--xc) 8%,transparent)}.xp-b::after{content:'\203A';font-size:20px;line-height:1}.xp-b:hover{background:color-mix(in srgb,var(--xc) 14%,transparent)}.xp{--xc:var(--sea)}.xp.on{--xc:var(--accent)}.xp #arrBtn{flex:none}html.apnea .xp{display:none!important}html.ex-view #exampleNotice{display:none!important}</style></head>
 <body>
 <div class="wrap" id="authView" hidden>
   <div class="auth">
@@ -2096,7 +2096,7 @@ html #demoBar .dm-t,html.bn-sub #demoBar .dm-t{font-size:0!important}html #demoB
   <div class="au-demo" id="auDemo"><button type="button" class="au-try" id="auTry" data-i="tryNoAcc"></button><p class="au-dh" data-i="demoMode"></p></div>
 </div>
 <div class="wrap" id="appView">
-  <div class="demobar" id="demoBar" hidden><div class="dm-tx"><b class="dm-t"></b><span class="dm-x"></span></div><button type="button" class="dm-go" onclick="location.replace(location.pathname+'?login')"></button></div>
+  <div class="demobar" id="demoBar" hidden><div class="dm-tx"><b class="dm-t"></b><span class="dm-x"></span></div><button type="button" class="dm-go" onclick="try{sessionStorage.removeItem('sn-bn-cur')}catch(_){}location.replace(location.pathname+'?login')"></button></div>
   <header>
     <h1>Spearo <span>Diary</span></h1>
     <p class="tagline" id="tagline"></p>
@@ -3188,7 +3188,7 @@ function onData(list,meta){if(!window.__exFeed){window.__exReal=[list,meta];if(w
 var L=function(k){try{return t(k)}catch(_){return k}};var ex=null,ids=null;
 function exList(){if(ex)return ex;var w=window.__demo;try{var ds=demoStore();window.__demo=w;ds.sub(function(l){ex=l})}catch(e){window.__demo=w;ex=[]}ids=new Set((ex||[]).map(function(e){return e.id}));window.__exIds=ids;return ex}
 function realEmpty(){var r=window.__exReal;if(!r)return false;return !(r[0]||[]).some(function(e){return e&&e.id!=='checklist'&&e.type!=='checklist'})}
-function row(){var x=document.getElementById('exPl');if(!x){var cr=document.querySelector('.count-row');if(!cr)return null;x=document.createElement('div');x.className='xp';x.id='exPl';x.hidden=true;x.innerHTML='<button type="button" class="xp-b" id="exPlB"></button>';cr.parentNode.insertBefore(x,cr);x.querySelector('button').addEventListener('click',function(){set(!window.__exView)})}return x}
+function row(){var x=document.getElementById('exPl');if(!x){var cr=document.querySelector('.count-row');if(!cr)return null;x=document.createElement('div');x.className='xp';x.id='exPl';x.hidden=true;x.innerHTML='<button type="button" class="xp-b" id="exPlB"></button>';cr.parentNode.insertBefore(x,cr);x.querySelector('button').addEventListener('click',function(){this.blur();set(!window.__exView)})}return x}
 function place(){var x=row();if(!x)return;var on=!!window.__exView,show=on||(realEmpty()&&!document.documentElement.classList.contains('is-demo'));x.hidden=!show;x.classList.toggle('on',on);x.querySelector('button').textContent=L(on?'exPlOff':'exPlOn');var a=document.getElementById('arrBtn'),cr=document.querySelector('.count-row');if(a&&cr){if(show&&a.parentNode!==x)x.appendChild(a);else if(!show&&a.parentNode===x)cr.appendChild(a)}}
 function set(on){if(on===!!window.__exView){place();return}window.__exView=on;document.documentElement.classList.toggle('ex-view',on);window.__exFeed=true;try{if(on)onData(exList().map(function(e){return e}));else if(window.__exReal)onData(window.__exReal[0],window.__exReal[1])}finally{window.__exFeed=false}place();try{scrollTo({top:0,behavior:'smooth'})}catch(_){}}
 window.__exSet=set;
@@ -3312,7 +3312,7 @@ const fileDownloads={async save({filename,data}){
   const a=document.createElement('a');a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);
 }};
 let recovering=false;
-function showAuth(){
+function showAuth(){document.documentElement.classList.remove('go-login');
   $('appView').hidden=true;$('authView').hidden=false;
   $('authForm').hidden=recovering;$('newPassForm').hidden=!recovering;document.querySelector('#authView .tabs').hidden=recovering;
   $('authView').querySelector('[data-i="authIntro"]').hidden=recovering;$('aForgot').hidden=authMode!=='in';
@@ -3370,7 +3370,7 @@ $('newPassForm').addEventListener('submit',async ev=>{
 });
 $('signOut').addEventListener('click',async()=>{try{const u=JSON.parse(localStorage.getItem('sd-user')||'null');localStorage.removeItem('sd-user');if(u){localStorage.removeItem('sd-cache-'+u.id)}}catch(e){}try{await Promise.race([sb.auth.signOut({scope:'local'}),new Promise(r=>setTimeout(r,1500))])}catch(e){}try{Object.keys(localStorage).filter(k=>/^sb-.*-auth-token/.test(k)).forEach(k=>localStorage.removeItem(k))}catch(e){}try{sessionStorage.setItem('sd-lang-rl','1');sessionStorage.setItem('sd-keep-mode',document.documentElement.classList.contains('apnea')?'apnea':'hunt')}catch(e){}const f=document.createElement('div');f.style.cssText='position:fixed;inset:0;z-index:2147483600;background:var(--bg);opacity:0;transition:opacity .35s ease';document.body.appendChild(f);requestAnimationFrame(()=>requestAnimationFrame(()=>{f.style.opacity='1'}));setTimeout(()=>location.replace(location.pathname+'?demo'),360)});
 let started=false;
-function startApp(user){if(document.documentElement.classList.contains('is-demo')){try{location.replace(location.pathname)}catch(_){location.reload()}return}
+function startApp(user){document.documentElement.classList.remove('go-login');if(document.documentElement.classList.contains('is-demo')){try{location.replace(location.pathname)}catch(_){location.reload()}return}
   if(started||recovering)return;started=true;setTimeout(()=>{fcFillSelect();fcLoad()},300);
   $('authView').hidden=true;$('appView').hidden=false;
   $('who').textContent=user.email||'';$('setAccount').hidden=false;
@@ -8710,7 +8710,7 @@ Object.assign(T.pt,{delAcc:'Apagar a conta',delAccWarn:'Isto apaga para sempre t
 Object.assign(T.en,{delAcc:'Delete account',delAccWarn:'This permanently deletes all your entries, photos, previous versions and the account itself. It cannot be undone. To keep a copy, use “Download backup” under Your data first.',delAccType:'To confirm, type DELETE',delAccWord:'DELETE',delAccGo:'Delete everything for good',delAccWorking:'Deleting…',delAccNoFn:'Account deletion is not installed in the database yet.',delAccDone:'The account has been deleted.'});
 
 /* GitHub Pages lets browsers cache the page for 10 minutes: look for a newer build and reload when it is safe */
-(function(){const B='1798906050';if(B.indexOf('BUILD')>0||DEMO)return;let last=0;
+(function(){const B='1798909944';if(B.indexOf('BUILD')>0||DEMO)return;let last=0;
   const busy=()=>{const q=document.getElementById('quick');if(q&&q.value.trim())return true;return !!openDlg()||(document.activeElement&&document.activeElement.matches('input,textarea,select'))};
   async function check(){if(Date.now()-last<60000)return;last=Date.now();
     try{const r=await fetch(location.pathname,{cache:'reload'});const s=await r.text();const m=s.match(/const B='(\d+)'/);
@@ -10007,5 +10007,5 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',sta
 html.apnea .sdw-c{display:none!important}html:not(.apnea) .sdw-f{display:none!important}
 .sdw-i{overflow:hidden;min-height:0}
 .sdp{display:flex;align-items:center;gap:8px;width:fit-content;max-width:100%;margin:0 auto;padding:6px 14px;border-radius:999px;font-size:14px;line-height:1.3;color:var(--ink);background:color-mix(in srgb,var(--accent) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);box-sizing:border-box}
-.sdp svg{transition:color .3s ease}</style><script>(function(){var b=document.getElementById('auTry');if(b)b.addEventListener('click',function(){try{if(window.__demoSnap)window.__demoSnap();history.replaceState(null,'',location.pathname+'?demo'+location.hash);startDemo();scrollTo(0,0)}catch(e){location.replace(location.pathname+'?demo')}})})()</script></body>
+.sdp svg{transition:color .3s ease}</style><script>(function(){var b=document.getElementById('auTry');if(b)b.addEventListener('click',function(){try{if(window.__demoSnap)window.__demoSnap();history.replaceState(null,'',location.pathname+'?demo'+location.hash);startDemo();scrollTo(0,0)}catch(e){location.replace(location.pathname+'?demo')}})})()</script><script>setTimeout(function(){document.documentElement.classList.remove('go-login')},4000)</script></body>
 </html>
